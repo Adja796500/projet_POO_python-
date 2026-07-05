@@ -58,6 +58,8 @@ l'offre gratuite (comportement attendu, pas une erreur de votre part).
 python code/main.py
 ```
 
+## lien github
+https://github.com/Adja796500/projet_POO_python-/tree/27a98c7c384cbef5b5169a12ceaedbe8b3e9fb35/code
 ## Structure du dépôt
 
 ```
